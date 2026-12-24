@@ -1,5 +1,5 @@
 # free signals: https://194-242-56-10.sslip.io/m/gh
-yfinance>=1.0.0
+yfinance>=1.9.0
 pandas>=3.1.2
 numpy>=2.0.0
 scipy>=1.14.0
